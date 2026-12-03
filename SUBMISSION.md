@@ -2,7 +2,7 @@
 **Candidate Name:** Vibhav Sharma  
 **Institution & Roll Identifier:** Vellore Institute of Technology | 23BPS1158  
 **GitHub Repository Link:** https://github.com/Vibhav-Sharma/yubi-challenge-1  
-**Target Commit Hash:** `[Exact 7-to-40 character SHA]`
+**Target Commit Hash:** `57c18e73bf943d04ac929310b0c84215092aeab9`
 
 ---
 
