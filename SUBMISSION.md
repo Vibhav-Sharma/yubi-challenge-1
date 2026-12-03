@@ -1,7 +1,7 @@
 **Submission Header:** Problem 1 – High-Precision Bond Pricing Engine  
-**Candidate Name:** `[Full Name]`  
-**Institution & Roll Identifier:** `[College Name | Roll Number]`  
-**GitHub Repository Link:** `[URL]`  
+**Candidate Name:** Vibhav Sharma  
+**Institution & Roll Identifier:** Vellore Institute of Technology | 23BPS1158  
+**GitHub Repository Link:** https://github.com/Vibhav-Sharma/yubi-challenge-1  
 **Target Commit Hash:** `[Exact 7-to-40 character SHA]`
 
 ---
@@ -56,5 +56,5 @@ Fixed-income valuation pipelines often break under IEEE-754 floating-point drift
 
 ## 8. AI Assistance Audit Log (Mandatory)
 
-- **Tools Used:** `[Specify LLM/AI assistant used, e.g., Antigravity / Gemini]` for scaffolding, implementation, and Hypothesis tests.
+- **Tools Used:** Antigravity (Google Gemini) for scaffolding, implementation, and Hypothesis tests.
 - **Documented AI Bug & Fix:** Initially `price_from_yield` computed `clean = dirty_raw - accrued_raw` at full 28-digit precision. Hypothesis caught a `1-ULP` (`5e-28`) failure of `dirty == clean + accrued` when `dirty` (`3765.30...`, 24 fractional digits) and `accrued` (`181.0054...`, 25 fractional digits) had mismatched exponents, causing `(dirty - accrued) + accrued` to round differently at digit 28. **Fix:** Added scale-invariant `_accounting_quantum` (`Decimal.adjusted() - 22`, clamped at `<= -16`) in `src/pricing/engine.py` so `accrued` and `clean` share a grid within `<= 23` significant digits and `dirty = clean + accrued` is lossless.
