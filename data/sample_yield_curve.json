@@ -1,0 +1,15 @@
+{
+  "curve_name": "IN_GSEC_PAR_CURVE_2026_06_15",
+  "valuation_date": "2026-06-15",
+  "points": [
+    { "tenor_years": "0.25", "par_yield": "0.0645", "frequency": "QUARTERLY" },
+    { "tenor_years": "0.5", "par_yield": "0.0655", "frequency": "SEMI_ANNUAL" },
+    { "tenor_years": "1.0", "par_yield": "0.0668", "frequency": "SEMI_ANNUAL" },
+    { "tenor_years": "2.0", "par_yield": "0.0680", "frequency": "SEMI_ANNUAL" },
+    { "tenor_years": "3.0", "par_yield": "0.0692", "frequency": "SEMI_ANNUAL" },
+    { "tenor_years": "5.0", "par_yield": "0.0705", "frequency": "SEMI_ANNUAL" },
+    { "tenor_years": "7.0", "par_yield": "0.0714", "frequency": "SEMI_ANNUAL" },
+    { "tenor_years": "10.0", "par_yield": "0.0725", "frequency": "SEMI_ANNUAL" }
+  ]
+}
+

@@ -1,0 +1,53 @@
+{
+  "constant_elasticity_issue": {
+    "issue_size": "5000",
+    "model_type": "constant_elasticity",
+    "scale_a": "250000000",
+    "elasticity_ed": "-2.35",
+    "min_price": "80",
+    "max_price": "120",
+    "bond_term_sheet": {
+      "bond_id": "YUBI-PRIMARY-2031",
+      "bond_type": "FIXED",
+      "face_value": "100",
+      "coupon_rate": "0.0750",
+      "coupon_frequency": "SEMI_ANNUAL",
+      "issue_date": "2026-06-15",
+      "maturity_date": "2031-06-15",
+      "settlement_date": "2026-06-15",
+      "day_count_convention": "ACT/ACT_ISMA",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "stub_type": "AUTO",
+      "currency": "INR"
+    }
+  },
+  "institutional_order_book": {
+    "issue_size": "1000",
+    "model_type": "order_book",
+    "min_price": "95",
+    "max_price": "105",
+    "bids": [
+      { "bidder_id": "SBI_MF", "price": "101.20", "quantity": "200" },
+      { "bidder_id": "HDFC_LIFE", "price": "100.80", "quantity": "250" },
+      { "bidder_id": "ICICI_PRU", "price": "100.40", "quantity": "350" },
+      { "bidder_id": "NIPPON_DEBT", "price": "100.00", "quantity": "400" },
+      { "bidder_id": "KOTAK_TREASURY", "price": "99.60", "quantity": "350" },
+      { "bidder_id": "AXIS_MF", "price": "99.10", "quantity": "300" }
+    ],
+    "bond_term_sheet": {
+      "bond_id": "YUBI-BOOKBUILD-2031",
+      "bond_type": "FIXED",
+      "face_value": "100",
+      "coupon_rate": "0.0750",
+      "coupon_frequency": "SEMI_ANNUAL",
+      "issue_date": "2026-06-15",
+      "maturity_date": "2031-06-15",
+      "settlement_date": "2026-06-15",
+      "day_count_convention": "ACT/ACT_ISMA",
+      "business_day_convention": "MODIFIED_FOLLOWING",
+      "stub_type": "AUTO",
+      "currency": "INR"
+    }
+  }
+}
+
